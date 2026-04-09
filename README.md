@@ -1,4 +1,4 @@
-# Deep Learning Coursework
+# Deep Learning Coursework - Speech Command Classification
 
 This repository contains my coursework on building a deep learning model to classify spoken words(12 classes) using spectrogram images.
 
